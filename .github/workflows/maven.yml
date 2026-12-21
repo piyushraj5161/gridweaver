@@ -22,3 +22,8 @@ jobs:
 
       - name: Build with Maven
         run: mvn clean package
+      - name: Verify Java Version
+        run: java -version
+
+      - name: Verify Maven Version
+        run: mvn -version
